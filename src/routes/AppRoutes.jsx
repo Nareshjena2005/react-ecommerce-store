@@ -9,8 +9,8 @@ import MainProtected from './protected/MainProtected';
 import HomePage from '../shared/ui/pages/HomePage';
 import ProductPage from '../features/product/ui/pages/ProductPage';
 import MainLayout from '../app/Layout/MainLayout';
-import OrderPage from '../features/order/ui/pages/Orderpage';
-import CartPage from '../features/cart/ui/pages/Cartpage';
+import OrderPage from '../features/order/ui/pages/OrderPage'; 
+import CartPage from '../features/cart/ui/pages/CartPage'; 
 import { useDispatch } from 'react-redux';
 
 import { hydrationUserAction } from '../features/auth/state/authaction';
