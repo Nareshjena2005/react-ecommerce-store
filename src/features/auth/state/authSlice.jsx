@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { loginUserAction } from "./authaction";
-import { hydrationUserAction } from "./authaction";
+import { loginUserAction } from "./authAction";
+import { hydrationUserAction } from "./authAction";
 const authSlice = createSlice({
   name: "auth",
   initialState: {
