@@ -12,8 +12,7 @@ import MainLayout from '../app/Layout/MainLayout';
 import OrderPage from '../features/order/ui/pages/OrderPage'; 
 import CartPage from '../features/cart/ui/pages/CartPage'; 
 import { useDispatch } from 'react-redux';
-
-import { hydrationUserAction } from '../features/auth/state/authaction';
+import { hydrationUserAction } from '../features/auth/state/authAction';
 import About from '../shared/ui/pages/About';
 const AppRoutes = () => {
   const dispatch =  useDispatch();
