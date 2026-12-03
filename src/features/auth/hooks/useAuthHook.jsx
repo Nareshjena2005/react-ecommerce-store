@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import { useForm } from 'react-hook-form';
 import { useDispatch } from 'react-redux';
-import { loginUserAction } from "../state/authaction";
+import { loginUserAction } from "../state/authAction";
 
 export const useAuth = () => {
   const dispatch = useDispatch();
